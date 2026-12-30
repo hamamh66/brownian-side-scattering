@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software when using its results."
+title: "Scattering order in side images of Brownian colloids"
+authors:
+  - family-names: Hamam
+    given-names: Habib
+version: 4.0.0
+license: MIT
